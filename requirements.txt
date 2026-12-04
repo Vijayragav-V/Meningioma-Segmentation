@@ -1,0 +1,11 @@
+# Direct dependencies. Colab supplies google.colab and the notebook kernel.
+# The original package versions were not recorded.
+huggingface-hub
+matplotlib
+nibabel
+numpy
+opencv-python-headless
+pandas
+scipy
+torch>=2.3
+tqdm

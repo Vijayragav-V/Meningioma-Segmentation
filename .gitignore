@@ -1,0 +1,13 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.env
+.env.*
+data/
+brats_men_subset/
+checkpoints/
+outputs/
+*.nii
+*.nii.gz
+*.pt
+*.pth
