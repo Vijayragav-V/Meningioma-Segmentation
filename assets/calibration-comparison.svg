@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310" role="img" aria-labelledby="title desc">
+  <title id="title">Full-volume Dice on the calibration cohort</title>
+  <desc id="desc">Grouped horizontal bars comparing default and calibrated mean Dice for V2, V4, and V5 on the same 99 patients. Values are from Table 1 of the technical report.</desc>
+  <rect width="720" height="310" rx="10" fill="#f7f9fc"/>
+  <g font-family="system-ui, sans-serif" fill="#172d3d">
+    <text x="28" y="35" font-weight="700" font-size="18">Mean full-volume Dice · calibration (n = 99)</text>
+    <rect x="29" y="52" width="12" height="12" rx="2" fill="#a8b8c6"/>
+    <text x="47" y="63" font-size="13">Default</text>
+    <rect x="119" y="52" width="12" height="12" rx="2" fill="#254c66"/>
+    <text x="137" y="63" font-size="13">Calibrated</text>
+    <path d="M 88 79 V 264" stroke="#d3dde5"/>
+    <text x="88" y="285" text-anchor="middle" font-size="12">0.0</text>
+    <path d="M 204 79 V 264" stroke="#d3dde5"/>
+    <text x="204" y="285" text-anchor="middle" font-size="12">0.2</text>
+    <path d="M 320 79 V 264" stroke="#d3dde5"/>
+    <text x="320" y="285" text-anchor="middle" font-size="12">0.4</text>
+    <path d="M 436 79 V 264" stroke="#d3dde5"/>
+    <text x="436" y="285" text-anchor="middle" font-size="12">0.6</text>
+    <path d="M 552 79 V 264" stroke="#d3dde5"/>
+    <text x="552" y="285" text-anchor="middle" font-size="12">0.8</text>
+    <path d="M 668 79 V 264" stroke="#d3dde5"/>
+    <text x="668" y="285" text-anchor="middle" font-size="12">1.0</text>
+    <text x="30" y="109" font-weight="700" font-size="15">V2</text>
+    <rect x="88" y="85" width="352.70" height="16" rx="2" fill="#a8b8c6"/>
+    <text x="448.70" y="98" font-size="13">0.6081</text>
+    <rect x="88" y="107" width="372.77" height="16" rx="2" fill="#254c66"/>
+    <text x="468.77" y="120" font-size="13">0.6427</text>
+    <text x="30" y="171" font-weight="700" font-size="15">V4</text>
+    <rect x="88" y="147" width="392.14" height="16" rx="2" fill="#a8b8c6"/>
+    <text x="488.14" y="160" font-size="13">0.6761</text>
+    <rect x="88" y="169" width="408.55" height="16" rx="2" fill="#254c66"/>
+    <text x="504.55" y="182" font-size="13">0.7044</text>
+    <text x="30" y="233" font-weight="700" font-size="15">V5</text>
+    <rect x="88" y="209" width="391.85" height="16" rx="2" fill="#a8b8c6"/>
+    <text x="487.85" y="222" font-size="13">0.6756</text>
+    <rect x="88" y="231" width="393.41" height="16" rx="2" fill="#254c66"/>
+    <text x="489.41" y="244" font-size="13">0.6783</text>
+  </g>
+</svg>
